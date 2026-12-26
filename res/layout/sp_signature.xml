@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:padding="6dp">
+    <ImageView android:layout_width="52dp" android:layout_height="25dp" android:src="@drawable/sp_logo" android:contentDescription="@null"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/sp_byline" android:textSize="15sp" android:textStyle="bold" android:textColor="#102041"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/sp_copyright" android:gravity="center" android:textSize="11sp" android:textColor="#485C76"/>
+</LinearLayout>
